@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --primaria: rgb(12, 27, 13);
+  --secundaria: rgba(187, 255, 0, 0.116);
+  --texto: rgb(253, 255, 151);
+}
+
+img {
+  width: 100px;
+}
+
+body {
+  background-color: var(--primaria);
+  color: var(--texto);
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  margin: 50px auto;
+  gap: 50px;
+  transition: all ease-in-out 0.3s;
+}
+
+header .searchContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: all ease-in-out 0.3s;
+}
+.searchContainer p {
+  font-size: 10px;
+  display: none;
+  transition: all ease-in-out 0.3s;
+}
+
+header div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header input {
+  width: 300px;
+  color: var(--texto);
+  text-align: center;
+  padding: 5px;
+  border-radius: 15px;
+  border: solid 2px var(--secundaria);
+  background-color: transparent;
+}
+
+header button {
+  padding: 5px;
+  border-radius: 15px;
+  border: solid 2px var(--secundaria);
+  background-color: var(--secundaria);
+  cursor: pointer;
+  color: var(--texto);
+}
+header button:hover {
+  background-color: var(--primaria);
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 0px 30px;
+  padding-bottom: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  border: solid 3px var(--secundaria);
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.1s ease-in-out;
+  cursor: default;
+}
+.card:hover {
+  border: solid 3px rgb(49, 49, 49);
+  transform: scale(1.02);
+}
+
+.card a {
+  text-align: center;
+  padding: 5px;
+  border-radius: 15px;
+  border: solid 2px var(--secundaria);
+  background-color: var(--secundaria);
+  cursor: pointer;
+  color: var(--texto);
+  text-underline-offset: 4px;
+}
+.card a:hover {
+  background-color: rgb(49, 49, 49);
+}

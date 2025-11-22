@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Violino",
+    "ano": 1500,
+    "descrição": "Instrumento de cordas friccionadas com timbre brilhante, muito utilizado em orquestras e música de câmara.",
+    "url": "https://pt.wikipedia.org/wiki/Violino"
+  },
+  {
+    "name": "Piano",
+    "ano": 1700,
+    "descrição": "Instrumento de teclado capaz de harmonias e melodias simultâneas, presente na música clássica e popular.",
+    "url": "https://pt.wikipedia.org/wiki/Piano"
+  },
+  {
+    "name": "Violão",
+    "ano": 1500,
+    "descrição": "Instrumento de cordas dedilhadas amplamente utilizado em diversos estilos musicais ao redor do mundo.",
+    "url": "https://pt.wikipedia.org/wiki/Viol%C3%A3o"
+  },
+  {
+    "name": "Saxofone",
+    "ano": 1840,
+    "descrição": "Instrumento de sopro da família das madeiras, muito popular em jazz, blues e música clássica moderna.",
+    "url": "https://pt.wikipedia.org/wiki/Saxofone"
+  },
+  {
+    "name": "Bateria",
+    "ano": 1900,
+    "descrição": "Conjunto de tambores e pratos fundamental na formação rítmica de estilos como rock, pop e jazz.",
+    "url": "https://pt.wikipedia.org/wiki/Bateria_(instrumento_musical)"
+  },
+  {
+    "name": "Flauta Transversal",
+    "ano": 1847,
+    "descrição": "Aerofone de bocal, geralmente de metal, usado em orquestras, bandas e música de câmara. Modelo moderno desenvolvido por Theobald Boehm.",
+    "url": "https://pt.wikipedia.org/wiki/Flauta_transversal"
+  },
+  {
+    "name": "Trompete",
+    "ano": 1500,
+    "descrição": "Instrumento de sopro da família dos metais, conhecido pelo seu timbre potente e brilhante.",
+    "url": "https://pt.wikipedia.org/wiki/Trompete"
+  },
+  {
+    "name": "Violoncelo",
+    "ano": 1600,
+    "descrição": "Instrumento de cordas friccionadas, maior que a viola e menor que o contrabaixo, tocado na posição vertical.",
+    "url": "https://pt.wikipedia.org/wiki/Violoncelo"
+  },
+  {
+    "name": "Contrabaixo (Acústico)",
+    "ano": 1600,
+    "descrição": "O maior e mais grave instrumento de cordas friccionadas da orquestra; essencial para a base harmônica.",
+    "url": "https://pt.wikipedia.org/wiki/Contrabaixo_(instrumento)"
+  },
+  {
+    "name": "Clarinete",
+    "ano": 1700,
+    "descrição": "Instrumento de sopro com palheta simples, muito versátil e com ampla extensão, usado em diversos gêneros.",
+    "url": "https://pt.wikipedia.org/wiki/Clarinete"
+  },
+  {
+    "name": "Harpa",
+    "ano": -3000,
+    "descrição": "Antigo instrumento de cordas dedilhadas, caracterizado por uma série de cordas esticadas em um quadro.",
+    "url": "https://pt.wikipedia.org/wiki/Harpa"
+  },
+  {
+    "name": "Trombone",
+    "ano": 1400,
+    "descrição": "Instrumento de sopro de metal com uma vara deslizante (em modelos mais comuns) que altera a altura do som.",
+    "url": "https://pt.wikipedia.org/wiki/Trombone"
+  },
+  {
+    "name": "Oboé",
+    "ano": 1700,
+    "descrição": "Instrumento de sopro com palheta dupla, conhecido por seu som melancólico e usado para afinar a orquestra.",
+    "url": "https://pt.wikipedia.org/wiki/Obo%C3%A9"
+  },
+  {
+    "name": "Fagote",
+    "ano": 1700,
+    "descrição": "Instrumento de sopro com palheta dupla, o tenor/baixo da família das madeiras, com um som encorpado e ressonante.",
+    "url": "https://pt.wikipedia.org/wiki/Fagote"
+  },
+  {
+    "name": "Acordeão",
+    "ano": 1829,
+    "descrição": "Instrumento aerofone de fole e teclado/botões, muito popular na música folclórica e em vários estilos regionais.",
+    "url": "https://pt.wikipedia.org/wiki/Acorde%C3%A3o"
+  },
+  {
+    "name": "Guitarra Elétrica",
+    "ano": 1931,
+    "descrição": "Instrumento de cordas que usa captadores eletromagnéticos para converter a vibração das cordas em sinal elétrico.",
+    "url": "https://pt.wikipedia.org/wiki/Guitarra_el%C3%A9trica"
+  },
+  {
+    "name": "Baixo Elétrico",
+    "ano": 1935,
+    "descrição": "Instrumento de cordas, similar à guitarra, mas com um registro mais grave, fundamental na seção rítmica moderna.",
+    "url": "https://pt.wikipedia.org/wiki/Baixo_el%C3%A9trico"
+  },
+  {
+    "name": "Marimba",
+    "ano": 1850,
+    "descrição": "Instrumento de percussão melódica com teclas de madeira (idiofone) e ressonadores; originário da África e América Central.",
+    "url": "https://pt.wikipedia.org/wiki/Marimba"
+  },
+  {
+    "name": "Tuba",
+    "ano": 1835,
+    "descrição": "O maior e mais grave instrumento de sopro da família dos metais, essencial para as linhas de baixo em orquestras e bandas.",
+    "url": "https://pt.wikipedia.org/wiki/Tuba_(instrumento_musical)"
+  },
+  {
+    "name": "Bandolim",
+    "ano": 1700,
+    "descrição": "Instrumento de cordas dedilhadas da família do alaúde, popular em diversos estilos folclóricos, como o choro e o bluegrass.",
+    "url": "https://pt.wikipedia.org/wiki/Bandolim"
+  },
+  {
+    "name": "Berimbau",
+    "ano": 1500,
+    "descrição": "Instrumento de corda percutida de origem africana, fundamental na capoeira, com uma cabaça como ressonador.",
+    "url": "https://pt.wikipedia.org/wiki/Berimbau"
+  },
+  {
+    "name": "Sintetizador",
+    "ano": 1964,
+    "descrição": "Instrumento eletrônico capaz de gerar, manipular e combinar sinais elétricos para produzir sons e timbres variados.",
+    "url": "https://pt.wikipedia.org/wiki/Sintetizador"
+  },
+  {
+    "name": "Gaita de Foles",
+    "ano": -100,
+    "descrição": "Instrumento aerofone que armazena ar em um saco (fole) e o libera através de tubos com palhetas; popular na Escócia e Irlanda.",
+    "url": "https://pt.wikipedia.org/wiki/Gaita_de_foles"
+  },
+  {
+    "name": "Ukulele",
+    "ano": 1880,
+    "descrição": "Instrumento de cordas dedilhadas, de origem portuguesa, popularizado no Havaí; uma versão menor do violão.",
+    "url": "https://pt.wikipedia.org/wiki/Ukulele"
+  },
+  {
+    "name": "Tamborim",
+    "ano": 1800,
+    "descrição": "Pequeno tambor de percussão, sem pele ressonante, tocado com uma baqueta; essencial no samba e no pagode.",
+    "url": "https://pt.wikipedia.org/wiki/Tamborim"
+  },
+  {
+    "name": "Cravo",
+    "ano": 1500,
+    "descrição": "Instrumento de teclado antecessor do piano, onde as cordas são pinçadas em vez de percutidas; popular no período Barroco.",
+    "url": "https://pt.wikipedia.org/wiki/Cravo_(instrumento_musical)"
+  },
+  {
+    "name": "Flauta Doce",
+    "ano": 1300,
+    "descrição": "Instrumento de sopro da família das madeiras com um bocal de apito; popular desde a Idade Média, hoje usado em educação musical.",
+    "url": "https://pt.wikipedia.org/wiki/Flauta_doce"
+  },
+  {
+    "name": "Tímpanos",
+    "ano": 1600,
+    "descrição": "Tambores grandes de orquestra com afinação definida, usados principalmente em música clássica para efeitos dramáticos.",
+    "url": "https://pt.wikipedia.org/wiki/T%C3%ADmpano_(instrumento_musical)"
+  },
+  {
+    "name": "Sanshin",
+    "ano": 1500,
+    "descrição": "Instrumento de cordas dedilhadas de Okinawa, Japão, com um corpo coberto por pele de cobra.",
+    "url": "https://pt.wikipedia.org/wiki/Sanshin"
+  },
+  {
+    "name": "Gaita (Harmónica)",
+    "ano": 1821,
+    "descrição": "Instrumento de sopro com palhetas livres, usado em diversos gêneros, sendo muito popular no blues e música folclórica.",
+    "url": "https://pt.wikipedia.org/wiki/Gaita_(instrumento_musical)"
+  }
+]
